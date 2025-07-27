@@ -1,0 +1,90 @@
+%
+% File: Title.tex
+% Author: V?ctor Bre?a-Medina
+% Description: Contains the title page
+%
+% UoB guidelines:
+% 
+% At the top of the title page, within the margins, the dissertation should give the title and, if 
+% necessary, sub-title and volume number. If the dissertation is in a language other than English, the 
+% title must be given in that language and in English. The full name of the author should be in the 
+% centre of the page. At the bottom centre should be the words ?A dissertation submitted to the 
+% University of Bristol in accordance with the requirements for award of the degree of ? in the 
+% Faculty of ...?, with the name of the school and month and year of submission. The word count of 
+% the dissertation (text only) should be entered at the bottom right-hand side of the page.
+%
+%
+%\hspace{5cm}
+%\pagecolor{fondpaille}\afterpage{\nopagecolor}
+\begin{titlingpage}
+\begin{SingleSpace}
+
+%\calccentering{\unitlength} 
+\begin{adjustwidth*}{\unitlength}{-\unitlength}
+\begin{figure}[H]
+\begin{minipage}[t]{0.40\textwidth}
+%\raggedright  
+\includegraphics[width=\textwidth]{logos/logo fsega.png}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.40\textwidth}
+%\raggedleftscale=0.15
+\includegraphics[width=\textwidth]{logos/logoafb.jpg}
+\end{minipage}
+\hspace{-0.5cm}
+\end{figure}
+\hspace{3cm}
+\vspace{-1cm}
+\begin{center}
+\rule[0.5ex]{\linewidth}{2pt}\vspace*{-\baselineskip}\vspace*{3.2pt}
+\rule[0.5ex]{\linewidth}{1pt}\\[\baselineskip]
+{\LARGE{\textcolor{darkgreen} {\textsc{CONTRIBUTION A L’AMELIORATION DE L’ACCESSIBILITE DES PERSONNES A MOBILITE REDUITE DANS LA CONCEPTION DES ERP : CAS DES INFRASTRUCTURES SANITAIRES AU CAMEROUN}
+}}}\\[4mm]
+{\Large \textcolor{darkgreen}{}}\\
+\rule[0.5ex]{\linewidth}{1pt}\vspace*{-\baselineskip}\vspace{3.2pt}
+\rule[0.5ex]{\linewidth}{2pt}\\
+\vspace{4mm}
+{\Large \textbf{Mémoire de fin d'études}}\\
+\vspace{6mm}
+{\Large Présenté et soutenu par } \\
+\vspace{6mm}
+{\Large \textsc{\textbf{\textcolor{darkgreen}{NKAMGUE MEFFO Gaëlle Léa (19E23939)}}}}\\
+\vspace{8mm}
+{\Large Filière : }{\normalsize \textbf{MANAGEMENT DES ACTIVITÉS COMMERCIALES ET SOCIALES (MACS)}}\\
+\vspace{3mm}
+{\Large Option :} {\normalsize \textbf{MARKETING ET INGÉNIERIE COMMERCIALE (MIC)}}\\
+% {\Large En vue de l'obtention du :} \\
+% {\Large \textbf{\textcolor{darkgreen}{Master en management des activités commerciales et sociales (MACS)}}}\\
+\vspace{8mm}
+
+{\Large Sous la Supervision de :}\\
+\vspace{4mm}
+{\normalsize \textsc{\textbf{\textcolor{black}{Dr Jean MBASSI, Encadreur Academique}}}}\\
+\vspace{4.5mm}
+{\normalsize \textsc{\textbf{\textcolor{black}{M. Isaac EKOLLO, Encadreur Professionnel }}}}
+\vspace{4.5mm}
+
+\vspace{4.5mm}
+\begin{tabular}{c}
+{\Large \textcolor{darkgreen}{Année académique 2024-2025}}\\\\
+% {\Large \textcolor{darkgreen}{Mémoire soutenu le 23 Septembre 2024}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ \begin{tikzpicture}[remember picture, overlay,color=darkgreen]
+\node[anchor=north west] at (current page.north west){%
+\pgfornament[width=2cm]{61}};
+\node[anchor=north east] at (current page.north east){%
+\pgfornament[width=2cm,symmetry=v]{61}};
+\node[anchor=south west] at (current page.south west){%
+\pgfornament[width=2cm,symmetry=h]{61}};
+\node[anchor=south east] at (current page.south east){%
+\pgfornament[width=2cm,symmetry=c]{61}};
+\end{tikzpicture}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\end{tabular}
+
+\end{center}
+
+\end{adjustwidth*}
+
+\end{SingleSpace}
+\end{titlingpage}
